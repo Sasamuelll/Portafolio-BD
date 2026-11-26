@@ -1,0 +1,33 @@
+{
+  "_id": "SEN-KEN-014",
+  "localidad": "Kennedy",
+  "estacion": "Parque Timiza",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -74.1576,
+      4.6097
+    ]
+  },
+  "modelo": "AQ-200",
+  "schemaVersion": 1,
+  "variables": [
+    "pm25",
+    "pm10",
+    "temp",
+    "hum"
+  ],
+  "instalado": {
+    "$date": "2024-03-12T15:00:00.000Z"
+  },
+  "activo": true,
+  "ultimaLectura": {
+    "ts": {
+      "$date": "2026-11-04T04:59:00.000Z"
+    },
+    "pm25": 23.6,
+    "pm10": 35.2,
+    "temp": 13.5,
+    "hum": 80
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_id": {
+    "$oid": "6720a1b2c3d4e5f603000001"
+  },
+  "nombre": "Andrés Rojas",
+  "vehiculo": {
+    "tipo": "moto",
+    "placa": "ABC12D"
+  },
+  "estado": "disponible",
+  "ubicacionActual": {
+    "type": "Point",
+    "coordinates": [
+      -74.0571,
+      4.6512
+    ]
+  },
+  "calificacion": {
+    "promedio": 4.8,
+    "total": 1210,
+    "suma": 5808
+  }
+}

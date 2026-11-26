@@ -1,0 +1,46 @@
+{
+  "_id": {
+    "$oid": "6720a1b2c3d4e5f604000001"
+  },
+  "restauranteId": {
+    "$oid": "6720a1b2c3d4e5f601000001"
+  },
+  "nombre": "Bandeja paisa",
+  "categoria": "platos fuertes",
+  "precio": {
+    "$numberDecimal": "38900"
+  },
+  "disponible": true,
+  "adiciones": [
+    {
+      "nombre": "Huevo extra",
+      "precio": {
+        "$numberDecimal": "3500"
+      }
+    },
+    {
+      "nombre": "Aguacate",
+      "precio": {
+        "$numberDecimal": "4000"
+      }
+    }
+  ],
+  "atributos": [
+    {
+      "k": "tamano",
+      "v": "grande"
+    },
+    {
+      "k": "nivelPicante",
+      "v": 0
+    },
+    {
+      "k": "aptoVegano",
+      "v": false
+    },
+    {
+      "k": "calorias",
+      "v": 1450
+    }
+  ]
+}

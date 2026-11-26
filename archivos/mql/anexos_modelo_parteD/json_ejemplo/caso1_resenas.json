@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "6720a1b2c3d4e5f606000001"
+  },
+  "restauranteId": {
+    "$oid": "6720a1b2c3d4e5f601000001"
+  },
+  "pedidoId": {
+    "$oid": "6720a1b2c3d4e5f605000001"
+  },
+  "cliente": {
+    "_id": {
+      "$oid": "6720a1b2c3d4e5f602000001"
+    },
+    "nombre": "Laura G."
+  },
+  "estrellas": 5,
+  "comentario": "Llegó caliente y rápido",
+  "fecha": {
+    "$date": "2026-11-02T23:10:00.000Z"
+  }
+}

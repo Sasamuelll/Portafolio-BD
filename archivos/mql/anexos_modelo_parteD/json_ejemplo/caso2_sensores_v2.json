@@ -1,0 +1,36 @@
+{
+  "_id": "SEN-CHA-003",
+  "localidad": "Chapinero",
+  "estacion": "Parque de los Hippies",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -74.0631,
+      4.6479
+    ]
+  },
+  "modelo": "AQ-300",
+  "schemaVersion": 2,
+  "variables": [
+    "pm25",
+    "pm10",
+    "temp",
+    "hum",
+    "co2"
+  ],
+  "instalado": {
+    "$date": "2026-09-01T14:00:00.000Z"
+  },
+  "reemplazaA": "SEN-CHA-001",
+  "activo": true,
+  "ultimaLectura": {
+    "ts": {
+      "$date": "2026-11-04T04:59:00.000Z"
+    },
+    "pm25": 12.3,
+    "pm10": 18.1,
+    "temp": 13.5,
+    "hum": 81,
+    "co2": 402
+  }
+}

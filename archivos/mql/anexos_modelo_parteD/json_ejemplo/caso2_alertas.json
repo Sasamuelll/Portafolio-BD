@@ -1,0 +1,14 @@
+{
+  "_id": {
+    "$oid": "6720b1b2c3d4e5f608000001"
+  },
+  "sensorId": "SEN-KEN-014",
+  "localidad": "Kennedy",
+  "variable": "pm25",
+  "valor": 38.3,
+  "umbral": 37,
+  "ts": {
+    "$date": "2026-11-03T11:17:00.000Z"
+  },
+  "estado": "abierta"
+}

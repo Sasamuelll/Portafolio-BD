@@ -1,0 +1,69 @@
+{
+  "_id": {
+    "$oid": "6720a1b2c3d4e5f601000001"
+  },
+  "nombre": "La Fonda del Arriero",
+  "ciudad": "Bogotá",
+  "localidad": "Chapinero",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -74.0602,
+      4.6486
+    ]
+  },
+  "categorias": [
+    "colombiana",
+    "parrilla"
+  ],
+  "activo": true,
+  "calificacion": {
+    "promedio": 4.6,
+    "total": 52341,
+    "suma": 240769,
+    "distribucion": {
+      "1": 600,
+      "2": 900,
+      "3": 2400,
+      "4": 11036,
+      "5": 37405
+    }
+  },
+  "resenasRecientes": [
+    {
+      "resenaId": {
+        "$oid": "6720a1b2c3d4e5f606000003"
+      },
+      "cliente": "Sofía R.",
+      "estrellas": 5,
+      "comentario": "La mejor bandeja de Chapinero",
+      "fecha": {
+        "$date": "2026-11-03T18:20:00.000Z"
+      }
+    },
+    {
+      "resenaId": {
+        "$oid": "6720a1b2c3d4e5f606000001"
+      },
+      "cliente": "Laura G.",
+      "estrellas": 5,
+      "comentario": "Llegó caliente y rápido",
+      "fecha": {
+        "$date": "2026-11-02T23:10:00.000Z"
+      }
+    },
+    {
+      "resenaId": {
+        "$oid": "6720a1b2c3d4e5f606000002"
+      },
+      "cliente": "Mateo P.",
+      "estrellas": 4,
+      "comentario": "Muy buena la bandeja",
+      "fecha": {
+        "$date": "2026-11-02T20:41:00.000Z"
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "direccion": "Cra 7 # 63-44"
+}
